@@ -3,6 +3,8 @@
 - https://aryanalibris.com/
 - https://libgen.ee/ (library Genesis)
 
+- https://openstax.org/subjects
+- https://www.gutenberg.org/
 
 [VPN]
 
